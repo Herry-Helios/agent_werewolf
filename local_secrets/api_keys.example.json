@@ -1,0 +1,27 @@
+{
+  "active_provider": "dashscope",
+  "providers": {
+    "deepseek": {
+      "api_key": "sk-your-deepseek-key",
+      "base_url": "https://api.deepseek.com"
+    },
+    "dashscope": {
+      "api_key": "sk-your-dashscope-key",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    }
+  },
+  "werewolf": {
+    "agent": {
+      "provider": "dashscope",
+      "model": "qwen3.7-max",
+      "thinking_enabled": true,
+      "reasoning_effort": null
+    },
+    "analyzer": {
+      "provider": "deepseek",
+      "model": "deepseek-v4-flash",
+      "thinking_enabled": false,
+      "reasoning_effort": null
+    }
+  }
+}

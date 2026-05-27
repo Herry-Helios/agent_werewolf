@@ -1,0 +1,27 @@
+# Secrets（勿提交真实密钥）
+local_secrets/api_keys.json
+.env
+
+# 本地样例 / 笔记（不上传）
+deepseek_sample_chat.py
+werewolf/测试结果.txt
+*.plan.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 虚拟环境 / 本地 conda
+.venv/
+.conda/
+
+# IDE / OS
+.cursor/
+.DS_Store
+.idea/
+.vscode/
